@@ -1,0 +1,25 @@
+.base-node-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.base-node-field-label {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Node container hover effect */
+.react-flow__node:hover {
+  box-shadow: var(--shadow-lg) !important;
+  border-color: var(--color-primary) !important;
+}
+
+.react-flow__node.selected {
+  box-shadow: 0 0 0 2px var(--color-primary), var(--shadow-lg) !important;
+  border-color: var(--color-primary) !important;
+}
+
